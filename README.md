@@ -59,7 +59,7 @@ src/          # Implementation files mirroring include/
 
 ## Author
 
-Made by **[Your Name]**
+Made by **[Nikan Majidi]**
 - GitHub: [@nikitaito](https://github.com/nikitaito)
 
 Contributions, bug reports, and suggestions are welcome — feel free to open an issue or pull request.
